@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Form Registrasi Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Form Registrasi Mahasiswa</h2>
+
+    <form id="regForm" action="proses.php" method="post">
+
+        <label for="nama">Nama Mahasiswa</label><br>
+        <input list="namaList" id="nama" name="nama" placeholder="Masukkan Nama" required>
+        <datalist id="namaList">
+            <option value="Siti Rahma">
+            <option value="Joko Sembung">
+            <option value="Andi Setiawan">
+            <option value="Budi Santoso">
+            <option value="Citra Lestari">
+        </datalist>
+        <br><br>
+
+        <label for="nim">NIM</label><br>
+        <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required>
+        <br><br>
+
+        <label for="matkul">Mata Kuliah</label><br>
+        <select id="matkul" name="matkul" required>
+            <option value="">-- Pilih Mata Kuliah --</option>
+            <option value="Algoritma dan Pemrograman">Algoritma dan Pemrograman</option>
+            <option value="Struktur Data">Struktur Data</option>
+            <option value="Basis Data">Basis Data</option>
+            <option value="Sistem Operasi">Sistem Operasi</option>
+        </select>
+        <br><br>
+
+        <label for="dosen">Dosen</label><br>
+        <select id="dosen" name="dosen" required>
+            <option value="">-- Pilih Dosen --</option>
+            <option value="Dr. Andi Setiawan">Dr. Andi Setiawan</option>
+            <option value="Ir. Siti Rahma, M.Kom">Ir. Siti Rahma, M.Kom</option>
+            <option value="Prof. Bambang Susilo">Prof. Bambang Susilo</option>
+            <option value="Dr. Lina Marlina">Dr. Lina Marlina</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Daftar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

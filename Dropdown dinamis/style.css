@@ -1,0 +1,10 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: azure;
+}
+
+select {
+    margin: 0 10px 20px 5px;
+    padding: 5px;
+}
